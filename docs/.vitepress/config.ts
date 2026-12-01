@@ -40,6 +40,7 @@ export default defineConfig({
                 { text: 'WildAI 订阅代订', link: '/toolbox/ai/bewild' },
                 { text: 'ChatGPT', link: '/toolbox/ai/chatgpt' },
                 { text: 'Codex 重连排查', link: '/toolbox/ai/codex-reconnecting-fix' },
+                { text: 'Agent Skills 合集', link: '/toolbox/ai/agent-skills' },
                 { text: 'Claude', link: '/toolbox/ai/claude' },
                 { text: 'Hugging Face', link: '/toolbox/ai/huggingface' }
               ]
