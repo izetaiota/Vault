@@ -70,7 +70,9 @@ export default defineConfig({
                 { text: '总览', link: '/toolbox/dev/' },
                 { text: 'Git 常用命令速查', link: '/toolbox/dev/git' },
                 { text: 'zlib CLI', link: '/toolbox/dev/zlib' },
-                { text: 'VitePress', link: '/toolbox/dev/vitepress' }
+                { text: 'VitePress', link: '/toolbox/dev/vitepress' },
+                { text: 'Art Design Pro', link: '/toolbox/dev/art-design-pro' },
+                { text: 'Taro', link: '/toolbox/dev/taro' }
               ]
             },
             {
