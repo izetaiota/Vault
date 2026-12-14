@@ -97,7 +97,8 @@ export default defineConfig({
               items: [
                 { text: '总览', link: '/toolbox/resources/' },
                 { text: 'iconfont', link: '/toolbox/resources/iconfont' },
-                { text: '飞书飞行社 · 知识合集', link: '/toolbox/resources/feishu-community' }
+                { text: '飞书飞行社 · 知识合集', link: '/toolbox/resources/feishu-community' },
+                { text: '飞书最佳实践库', link: '/toolbox/resources/feishu-practice-template' }
               ]
             },
             {
