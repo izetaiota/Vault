@@ -60,6 +60,7 @@ export default defineConfig({
                 { text: '总览', link: '/toolbox/desktop/' },
                 { text: 'awesome-mac', link: '/toolbox/desktop/awesome-mac' },
                 { text: 'Everything', link: '/toolbox/desktop/everything' },
+                { text: 'KeePassXC', link: '/toolbox/desktop/keepassxc' },
                 { text: 'Snipaste', link: '/toolbox/desktop/snipaste' }
               ]
             },
